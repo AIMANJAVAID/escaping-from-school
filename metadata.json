@@ -1,0 +1,6 @@
+{
+  "name": "Midnight Halls: Blackwood High",
+  "description": "A 3D first-person supernatural school horror and escape game set inside an abandoned midnight high school.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

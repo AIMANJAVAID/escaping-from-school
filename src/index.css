@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #050608;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: "Cinzel", Georgia, serif;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle CRT/film grain overlay (pointer-events none, zero backdrop-filter) */
+.horror-vignette {
+  background: radial-gradient(
+    circle at center,
+    transparent 45%,
+    rgba(3, 4, 7, 0.55) 82%,
+    rgba(2, 2, 4, 0.92) 100%
+  );
+}
+
+.damage-vignette {
+  background: radial-gradient(
+    circle at center,
+    transparent 35%,
+    rgba(165, 18, 18, 0.55) 80%,
+    rgba(120, 0, 0, 0.88) 100%
+  );
+}
+
+.locker-slats {
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.92) 0px,
+    rgba(0, 0, 0, 0.92) 22px,
+    transparent 22px,
+    transparent 34px
+  );
+}
