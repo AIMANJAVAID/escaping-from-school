@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import {
   CaughtModal,
   GameOverModal,
@@ -178,6 +179,7 @@ export default function App() {
       {showLeaderboard && (
         <LeaderboardModal onClose={() => setShowLeaderboard(false)} />
       )}
+      <Analytics />
     </div>
   );
 }
